@@ -1,0 +1,4 @@
+nomer_scepki,kolichestvo_vagonov,dlina_scepki,data_sostavleniya_scepki,vozmozhnost_reversivnogo_dvizheniya
+1,2,31.50,2026-01-15,t
+2,2,31.50,2026-02-10,t
+3,3,47.20,2026-03-01,f
